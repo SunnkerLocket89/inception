@@ -1,5 +1,5 @@
 version = 1
-revision = 2
+revision = 3
 requires-python = "==3.12.*"
 conflicts = [[
     { package = "inception", extra = "cpu" },
@@ -1055,22 +1055,22 @@ dependencies = [
     { name = "fsspec" },
     { name = "jinja2" },
     { name = "networkx" },
-    { name = "nvidia-cublas-cu12", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
-    { name = "nvidia-cuda-cupti-cu12", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
-    { name = "nvidia-cuda-nvrtc-cu12", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
-    { name = "nvidia-cuda-runtime-cu12", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
-    { name = "nvidia-cudnn-cu12", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
-    { name = "nvidia-cufft-cu12", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
-    { name = "nvidia-curand-cu12", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
-    { name = "nvidia-cusolver-cu12", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
-    { name = "nvidia-cusparse-cu12", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
-    { name = "nvidia-cusparselt-cu12", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
-    { name = "nvidia-nccl-cu12", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
-    { name = "nvidia-nvjitlink-cu12", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
-    { name = "nvidia-nvtx-cu12", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
-    { name = "setuptools" },
-    { name = "sympy" },
-    { name = "triton", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
+    { name = "nvidia-cublas-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-9-inception-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-9-inception-gpu') or (platform_machine != 'x86_64' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu') or (sys_platform != 'linux' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu')" },
+    { name = "nvidia-cuda-cupti-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-9-inception-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-9-inception-gpu') or (platform_machine != 'x86_64' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu') or (sys_platform != 'linux' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu')" },
+    { name = "nvidia-cuda-nvrtc-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-9-inception-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-9-inception-gpu') or (platform_machine != 'x86_64' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu') or (sys_platform != 'linux' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu')" },
+    { name = "nvidia-cuda-runtime-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-9-inception-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-9-inception-gpu') or (platform_machine != 'x86_64' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu') or (sys_platform != 'linux' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu')" },
+    { name = "nvidia-cudnn-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-9-inception-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-9-inception-gpu') or (platform_machine != 'x86_64' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu') or (sys_platform != 'linux' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu')" },
+    { name = "nvidia-cufft-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-9-inception-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-9-inception-gpu') or (platform_machine != 'x86_64' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu') or (sys_platform != 'linux' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu')" },
+    { name = "nvidia-curand-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-9-inception-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-9-inception-gpu') or (platform_machine != 'x86_64' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu') or (sys_platform != 'linux' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu')" },
+    { name = "nvidia-cusolver-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-9-inception-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-9-inception-gpu') or (platform_machine != 'x86_64' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu') or (sys_platform != 'linux' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu')" },
+    { name = "nvidia-cusparse-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-9-inception-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-9-inception-gpu') or (platform_machine != 'x86_64' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu') or (sys_platform != 'linux' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu')" },
+    { name = "nvidia-cusparselt-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-9-inception-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-9-inception-gpu') or (platform_machine != 'x86_64' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu') or (sys_platform != 'linux' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu')" },
+    { name = "nvidia-nccl-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-9-inception-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-9-inception-gpu') or (platform_machine != 'x86_64' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu') or (sys_platform != 'linux' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu')" },
+    { name = "nvidia-nvjitlink-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-9-inception-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-9-inception-gpu') or (platform_machine != 'x86_64' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu') or (sys_platform != 'linux' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu')" },
+    { name = "nvidia-nvtx-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-9-inception-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-9-inception-gpu') or (platform_machine != 'x86_64' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu') or (sys_platform != 'linux' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu')" },
+    { name = "setuptools", marker = "extra == 'extra-9-inception-cpu' or extra != 'extra-9-inception-gpu'" },
+    { name = "sympy", marker = "extra == 'extra-9-inception-cpu' or extra != 'extra-9-inception-gpu'" },
+    { name = "triton", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-9-inception-cpu') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-9-inception-gpu') or (platform_machine != 'x86_64' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu') or (sys_platform != 'linux' and extra == 'extra-9-inception-cpu' and extra == 'extra-9-inception-gpu')" },
     { name = "typing-extensions" },
 ]
 wheels = [
@@ -1108,8 +1108,8 @@ dependencies = [
     { name = "typing-extensions", marker = "extra == 'extra-9-inception-gpu'" },
 ]
 wheels = [
-    { url = "https://download.pytorch.org/whl/cu124/torch-2.6.0%2Bcu124-cp312-cp312-linux_x86_64.whl", hash = "sha256:a393b506844035c0dac2f30ea8478c343b8e95a429f06f3b3cadfc7f53adb597" },
-    { url = "https://download.pytorch.org/whl/cu124/torch-2.6.0%2Bcu124-cp312-cp312-win_amd64.whl", hash = "sha256:3313061c1fec4c7310cf47944e84513dcd27b6173b72a349bb7ca68d0ee6e9c0" },
+    { url = "https://download-r2.pytorch.org/whl/cu124/torch-2.6.0%2Bcu124-cp312-cp312-linux_x86_64.whl", hash = "sha256:a393b506844035c0dac2f30ea8478c343b8e95a429f06f3b3cadfc7f53adb597", upload-time = "2025-01-30T00:57:08Z" },
+    { url = "https://download-r2.pytorch.org/whl/cu124/torch-2.6.0%2Bcu124-cp312-cp312-win_amd64.whl", hash = "sha256:3313061c1fec4c7310cf47944e84513dcd27b6173b72a349bb7ca68d0ee6e9c0", upload-time = "2025-01-30T00:57:40Z" },
 ]
 
 [[package]]
@@ -1164,11 +1164,11 @@ wheels = [
 
 [[package]]
 name = "urllib3"
-version = "2.3.0"
+version = "2.7.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/aa/63/e53da845320b757bf29ef6a9062f5c669fe997973f966045cb019c3f4b66/urllib3-2.3.0.tar.gz", hash = "sha256:f8c5449b3cf0861679ce7e0503c7b44b5ec981bec0d1d3795a07f1ba96f0204d", size = 307268, upload-time = "2024-12-22T07:47:30.032Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/53/0c/06f8b233b8fd13b9e5ee11424ef85419ba0d8ba0b3138bf360be2ff56953/urllib3-2.7.0.tar.gz", hash = "sha256:231e0ec3b63ceb14667c67be60f2f2c40a518cb38b03af60abc813da26505f4c", size = 433602, upload-time = "2026-05-07T16:13:18.596Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c8/19/4ec628951a74043532ca2cf5d97b7b14863931476d117c471e8e2b1eb39f/urllib3-2.3.0-py3-none-any.whl", hash = "sha256:1cee9ad369867bfdbbb48b7dd50374c0967a0bb7710050facf0dd6911440e3df", size = 128369, upload-time = "2024-12-22T07:47:28.074Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/3e/5db95bcf282c52709639744ca2a8b149baccf648e39c8cc87553df9eae0c/urllib3-2.7.0-py3-none-any.whl", hash = "sha256:9fb4c81ebbb1ce9531cce37674bbc6f1360472bc18ca9a553ede278ef7276897", size = 131087, upload-time = "2026-05-07T16:13:17.151Z" },
 ]
 
 [[package]]
